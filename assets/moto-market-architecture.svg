@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="960" height="540" fill="#f6f7f9"/>
+  <text x="480" y="62" text-anchor="middle" font-size="26" font-weight="700" fill="#16181d">Moto Market — how data flows</text>
+  <text x="480" y="92" text-anchor="middle" font-size="16" fill="#5b6270">Live eBay listings → stored → served → explored by buyers</text>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#e8401c"/>
+    </marker>
+  </defs>
+  <g font-size="15">
+    <rect x="40" y="200" width="180" height="130" rx="14" fill="#fff" stroke="#d5d9e0" stroke-width="2"/>
+    <text x="130" y="248" text-anchor="middle" font-size="18" font-weight="700" fill="#16181d">eBay Browse API</text>
+    <text x="130" y="276" text-anchor="middle" fill="#5b6270">OAuth2 auth</text>
+    <text x="130" y="298" text-anchor="middle" fill="#5b6270">live eBay Motors listings</text>
+
+    <rect x="270" y="200" width="180" height="130" rx="14" fill="#fff" stroke="#d5d9e0" stroke-width="2"/>
+    <text x="360" y="248" text-anchor="middle" font-size="18" font-weight="700" fill="#16181d">FastAPI</text>
+    <text x="360" y="276" text-anchor="middle" fill="#5b6270">Python backend</text>
+    <text x="360" y="298" text-anchor="middle" fill="#5b6270">ingest + serve data</text>
+
+    <rect x="500" y="200" width="180" height="130" rx="14" fill="#fff" stroke="#d5d9e0" stroke-width="2"/>
+    <text x="590" y="248" text-anchor="middle" font-size="18" font-weight="700" fill="#16181d">PostgreSQL</text>
+    <text x="590" y="276" text-anchor="middle" fill="#5b6270">listing storage</text>
+    <text x="590" y="298" text-anchor="middle" fill="#5b6270">model · year · mileage</text>
+
+    <rect x="730" y="200" width="190" height="130" rx="14" fill="#16181d"/>
+    <text x="825" y="248" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">Streamlit + Plotly</text>
+    <text x="825" y="276" text-anchor="middle" fill="#c9cdd6">interactive dashboards</text>
+    <text x="825" y="298" text-anchor="middle" fill="#c9cdd6">compare asking prices</text>
+  </g>
+  <g stroke="#e8401c" stroke-width="3" marker-end="url(#a)">
+    <line x1="222" y1="265" x2="266" y2="265"/>
+    <line x1="452" y1="265" x2="496" y2="265"/>
+    <line x1="682" y1="265" x2="726" y2="265"/>
+  </g>
+  <rect x="270" y="400" width="420" height="70" rx="14" fill="#fff" stroke="#e8401c" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="480" y="430" text-anchor="middle" font-size="16" font-weight="700" fill="#16181d">User research: CU motorcycle club survey</text>
+  <text x="480" y="453" text-anchor="middle" font-size="14" fill="#5b6270">shaped which comparisons first-time buyers need</text>
+  <line x1="825" y1="335" x2="690" y2="420" stroke="#e8401c" stroke-width="2" stroke-dasharray="6 5"/>
+</svg>
